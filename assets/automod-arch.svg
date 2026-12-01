@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 210" width="100%">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; }
+      .header { fill: #161b22; }
+      .title { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #e6edf3; }
+      .sub { font: 500 11px ui-monospace, SFMono-Regular, monospace; fill: #7d8590; }
+      .box { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+      .box-active { fill: #13233a; stroke: #2f81f7; stroke-width: 1.5; }
+      .label { font: 700 12px ui-monospace, SFMono-Regular, monospace; fill: #e6edf3; }
+      .meta { font: 400 10px ui-monospace, SFMono-Regular, monospace; fill: #8b949e; }
+      .blue { fill: #58a6ff; }
+      .green { fill: #3fb950; }
+      .line { stroke: #30363d; stroke-width: 1.5; fill: none; }
+      .flow { stroke: #2f81f7; stroke-width: 2; stroke-dasharray: 6 6; fill: none; animation: dash 1.6s linear infinite; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes dash { to { stroke-dashoffset: -24; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    </style>
+  </defs>
+  <rect class="bg" x="1" y="1" width="818" height="208" rx="10" />
+  <path class="header" d="M2 11 Q2 2 11 2 H809 Q818 2 818 11 V36 H2 Z" />
+  <line x1="2" y1="36" x2="818" y2="36" stroke="#21262d" stroke-width="1" />
+  <text class="title" x="18" y="23">Automod CRM  ·  10-Tier RBAC &amp; Multi-Tenant Pipeline</text>
+  <circle class="green pulse" cx="764" cy="19" r="4" />
+  <text class="sub" x="774" y="23">LIVE</text>
+
+  <rect class="box" x="24" y="64" width="160" height="72" rx="8" />
+  <text class="label blue" x="104" y="92" text-anchor="middle">REACT 18 PWA</text>
+  <text class="meta" x="104" y="110" text-anchor="middle">111+ Role Views</text>
+  <text class="meta" x="104" y="124" text-anchor="middle">Kanban · Offline SW</text>
+
+  <line class="flow" x1="184" y1="100" x2="224" y2="100" />
+
+  <rect class="box-active" x="224" y="64" width="176" height="72" rx="8" />
+  <text class="label blue" x="312" y="92" text-anchor="middle">RBAC GUARD</text>
+  <text class="meta" x="312" y="110" text-anchor="middle">JWT + Blacklist</text>
+  <text class="meta" x="312" y="124" text-anchor="middle">tier0 – tier8 &amp; tier1A</text>
+
+  <line class="flow" x1="400" y1="100" x2="440" y2="100" />
+
+  <rect class="box" x="440" y="64" width="166" height="72" rx="8" />
+  <text class="label" x="523" y="92" text-anchor="middle">EXPRESS API</text>
+  <text class="meta" x="523" y="110" text-anchor="middle">116 Route Modules</text>
+  <text class="meta" x="523" y="124" text-anchor="middle">101 Controllers</text>
+
+  <line class="flow" x1="606" y1="100" x2="646" y2="100" />
+
+  <rect class="box" x="646" y="64" width="150" height="72" rx="8" />
+  <text class="label green" x="721" y="92" text-anchor="middle">POSTGRESQL</text>
+  <text class="meta" x="721" y="110" text-anchor="middle">43+ Core Tables</text>
+  <text class="meta" x="721" y="124" text-anchor="middle">110+ SQL Migrations</text>
+
+  <rect class="box" x="24" y="154" width="772" height="36" rx="6" />
+  <text class="sub" x="40" y="176">
+    <tspan class="green">✓</tspan> Multi-Tenant Isolation (company_id, branch_id)   ·   <tspan class="blue">860+</tspan> Routes   ·   Atomic SKU Deductions   ·   PDF Invoicing &amp; Encrypted Chat
+  </text>
+</svg>
