@@ -114,8 +114,8 @@ Normalized relational database systems built in PostgreSQL and SQL to enforce st
 ### GitHub Activity
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Techno-ProCoder&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Aarpit's GitHub Stats"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Techno-ProCoder&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages"/>
+  <img src="./assets/github-stats.svg" alt="Aarpit's GitHub Stats" width="49%"/>
+  <img src="./assets/top-langs.svg" alt="Top Languages" width="49%"/>
 </div>
 
 <br/>
