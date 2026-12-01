@@ -1,0 +1,84 @@
+name: Render Animated SVG Diagrams to GIF
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'assets/*.svg'
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Playwright & FFmpeg
+        run: |
+          pip install playwright
+          playwright install chromium
+          command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
+      - name: Render SVGs to smooth looping GIFs
+        run: |
+          python3 - << 'EOF'
+          import os, subprocess
+          from playwright.sync_api import sync_playwright
+
+          TARGETS = [
+              ("assets/automod-arch.svg", "assets/automod-arch.gif", 820, 210, 1600),
+              ("assets/stress-pipeline.svg", "assets/stress-pipeline.gif", 820, 210, 1800),
+              ("assets/roomease-db.svg", "assets/roomease-db.gif", 820, 190, 1800),
+          ]
+          FPS = 18
+
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for svg_path, gif_path, w, h, duration_ms in TARGETS:
+                  if not os.path.exists(svg_path):
+                      continue
+                  with open(svg_path, "r", encoding="utf-8") as f:
+                      svg_code = f.read()
+
+                  frames_dir = "/tmp/svg_frames"
+                  os.makedirs(frames_dir, exist_ok=True)
+                  for old in os.listdir(frames_dir):
+                      os.remove(os.path.join(frames_dir, old))
+
+                  page = browser.new_page(viewport={"width": w, "height": h})
+                  html_doc = f"""<!DOCTYPE html>
+                  <html><head><style>
+                    html, body {{ margin: 0; padding: 0; width: {w}px; height: {h}px; background: #0d1117; overflow: hidden; }}
+                    svg {{ display: block; width: {w}px; height: {h}px; }}
+                  </style></head><body>{svg_code}</body></html>"""
+                  page.set_content(html_doc)
+
+                  total_frames = max(1, int(round((duration_ms / 1000.0) * FPS)))
+                  for i in range(total_frames):
+                      t = i * (duration_ms / total_frames)
+                      page.evaluate(
+                          "(t) => { document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }); }",
+                          t,
+                      )
+                      page.screenshot(path=f"{frames_dir}/frame_{i:03d}.png")
+                  page.close()
+
+                  subprocess.run([
+                      "ffmpeg", "-y", "-framerate", str(FPS),
+                      "-i", f"{frames_dir}/frame_%03d.png",
+                      "-vf", "split[s0][s1];[s0]palettegen=max_colors=128:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=3",
+                      "-loop", "0", gif_path
+                  ], check=True)
+              browser.close()
+          EOF
+
+      - name: Commit generated GIFs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.gif
+          git diff --staged --quiet || git commit -m "chore: render animated diagram GIFs"
+          git push
