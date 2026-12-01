@@ -38,7 +38,9 @@ I focus on building production-structured software and data-driven systems where
 **[Fusing Personality Profiles and Social Media Insights for Stress Detection](https://doi.org/10.1007/978-3-032-16632-6_33)** — *Springer (LNCS), ICDCIT 2026* · Jan 2026
 
 <p align="center">
-  <img src="./assets/stress-pipeline.svg" alt="Stress Detection Research Pipeline" width="100%"/>
+  <a href="https://doi.org/10.1007/978-3-032-16632-6_33">
+    <img src="./assets/stress-pipeline.gif" alt="Stress Detection Research Pipeline" width="100%"/>
+  </a>
 </p>
 
 - Proposed a two-stage framework that infers latent personality traits from social media activity and fuses them with linguistic cues for stress assessment.
@@ -52,7 +54,9 @@ I focus on building production-structured software and data-driven systems where
 Full-stack Progressive Web App unifying customer/vehicle records, bay scheduling, Kanban job tracking, warehouse procurement, invoicing, and staff attendance across **10 hierarchical permission tiers**.
 
 <p align="center">
-  <img src="./assets/automod-arch.svg" alt="Automod CRM Architecture" width="100%"/>
+  <a href="https://github.com/Techno-ProCoder/automod-crm">
+    <img src="./assets/automod-arch.gif" alt="Automod CRM Architecture" width="100%"/>
+  </a>
 </p>
 
 - **Frontend:** React 18, Vite 7, Tailwind CSS, Recharts/Plotly dashboards, 111+ tier-specific screens, offline PWA support.
@@ -66,7 +70,9 @@ Full-stack Progressive Web App unifying customer/vehicle records, bay scheduling
 Normalized relational database systems built in PostgreSQL and SQL to enforce strict ACID consistency for room allocations, financial transfers, and audit trails.
 
 <p align="center">
-  <img src="./assets/roomease-db.svg" alt="RoomEase & Banking DBMS Architecture" width="100%"/>
+  <a href="https://aarpit-portfolio.aarpitroul.workers.dev/#projects">
+    <img src="./assets/roomease-db.gif" alt="RoomEase & Banking DBMS Architecture" width="100%"/>
+  </a>
 </p>
 
 - Engineered 3NF relational schemas with foreign-key constraints, PL/pgSQL triggers, and stored procedures preventing double-bookings and race-condition overdrafts.
