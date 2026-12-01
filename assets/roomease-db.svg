@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 190" width="100%">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; }
+      .header { fill: #161b22; }
+      .title { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #e6edf3; }
+      .sub { font: 500 11px ui-monospace, SFMono-Regular, monospace; fill: #7d8590; }
+      .box { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+      .box-g { fill: #0f2419; stroke: #3fb950; stroke-width: 1.5; }
+      .label { font: 700 12px ui-monospace, SFMono-Regular, monospace; fill: #e6edf3; }
+      .meta { font: 400 10px ui-monospace, SFMono-Regular, monospace; fill: #8b949e; }
+      .green { fill: #3fb950; }
+      .blue { fill: #58a6ff; }
+      .flow { stroke: #3fb950; stroke-width: 2; stroke-dasharray: 6 6; fill: none; animation: dash 1.8s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+  <rect class="bg" x="1" y="1" width="818" height="188" rx="10" />
+  <path class="header" d="M2 11 Q2 2 11 2 H809 Q818 2 818 11 V36 H2 Z" />
+  <line x1="2" y1="36" x2="818" y2="36" stroke="#21262d" stroke-width="1" />
+  <text class="title" x="18" y="23">RoomEase &amp; Banking DBMS  ·  ACID Relational Engine</text>
+  <text class="sub green" x="720" y="23">3NF / SQL</text>
+
+  <rect class="box" x="24" y="62" width="172" height="68" rx="8" />
+  <text class="label blue" x="110" y="88" text-anchor="middle">SCHEMA DESIGN</text>
+  <text class="meta" x="110" y="106" text-anchor="middle">3NF Normalized Tables</text>
+  <text class="meta" x="110" y="120" text-anchor="middle">FK &amp; Check Constraints</text>
+
+  <line class="flow" x1="196" y1="96" x2="236" y2="96" />
+
+  <rect class="box-g" x="236" y="62" width="184" height="68" rx="8" />
+  <text class="label green" x="328" y="88" text-anchor="middle">PL/pgSQL LOGIC</text>
+  <text class="meta" x="328" y="106" text-anchor="middle">Stored Procedures</text>
+  <text class="meta" x="328" y="120" text-anchor="middle">Automated Triggers</text>
+
+  <line class="flow" x1="420" y1="96" x2="460" y2="96" />
+
+  <rect class="box" x="460" y="62" width="164" height="68" rx="8" />
+  <text class="label" x="542" y="88" text-anchor="middle">TXN INTEGRITY</text>
+  <text class="meta" x="542" y="106" text-anchor="middle">Atomic Transfers</text>
+  <text class="meta" x="542" y="120" text-anchor="middle">Zero Double-Booking</text>
+
+  <line class="flow" x1="624" y1="96" x2="664" y2="96" />
+
+  <rect class="box" x="664" y="62" width="132" height="68" rx="8" />
+  <text class="label blue" x="730" y="88" text-anchor="middle">ANALYTICS</text>
+  <text class="meta" x="730" y="106" text-anchor="middle">Indexed Joins</text>
+  <text class="meta" x="730" y="120" text-anchor="middle">Aggregations</text>
+
+  <rect class="box" x="24" y="146" width="772" height="28" rx="6" />
+  <text class="sub" x="40" y="164">
+    PostgreSQL · OracleDB · PL/pgSQL · Query Optimization · Concurrency-Safe Bookings &amp; Financial Ledgers
+  </text>
+</svg>
