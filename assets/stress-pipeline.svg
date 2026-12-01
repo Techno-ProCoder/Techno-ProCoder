@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 210" width="100%">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; }
+      .header { fill: #161b22; }
+      .title { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #e6edf3; }
+      .sub { font: 500 11px ui-monospace, SFMono-Regular, monospace; fill: #7d8590; }
+      .box { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+      .box-hl { fill: #1b162a; stroke: #a371f7; stroke-width: 1.5; }
+      .label { font: 700 12px ui-monospace, SFMono-Regular, monospace; fill: #e6edf3; }
+      .meta { font: 400 10px ui-monospace, SFMono-Regular, monospace; fill: #8b949e; }
+      .purple { fill: #bc8cff; }
+      .blue { fill: #58a6ff; }
+      .green { fill: #3fb950; }
+      .flow { stroke: #a371f7; stroke-width: 2; stroke-dasharray: 6 6; fill: none; animation: dash 1.8s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+  <rect class="bg" x="1" y="1" width="818" height="208" rx="10" />
+  <path class="header" d="M2 11 Q2 2 11 2 H809 Q818 2 818 11 V36 H2 Z" />
+  <line x1="2" y1="36" x2="818" y2="36" stroke="#21262d" stroke-width="1" />
+  <text class="title" x="18" y="23">ICDCIT 2026 (Springer LNCS)  ·  Two-Stage Stress Detection Framework</text>
+  <text class="sub purple" x="720" y="23">PUBLISHED</text>
+
+  <rect class="box" x="24" y="64" width="168" height="72" rx="8" />
+  <text class="label blue" x="108" y="92" text-anchor="middle">SOCIAL DATA</text>
+  <text class="meta" x="108" y="110" text-anchor="middle">Heterogeneous Posts</text>
+  <text class="meta" x="108" y="124" text-anchor="middle">2 Benchmark Datasets</text>
+
+  <line class="flow" x1="192" y1="100" x2="232" y2="100" />
+
+  <rect class="box" x="232" y="54" width="170" height="42" rx="6" />
+  <text class="label" x="317" y="74" text-anchor="middle">STAGE 1: TRAITS</text>
+  <text class="meta" x="317" y="88" text-anchor="middle">Personality Inference</text>
+
+  <rect class="box" x="232" y="106" width="170" height="42" rx="6" />
+  <text class="label" x="317" y="126" text-anchor="middle">LINGUISTIC CUES</text>
+  <text class="meta" x="317" y="140" text-anchor="middle">Psycholinguistic Signals</text>
+
+  <path class="flow" d="M402 75 H426 V100 H452" />
+  <path class="flow" d="M402 127 H426 V100 H452" />
+
+  <rect class="box-hl" x="452" y="64" width="166" height="72" rx="8" />
+  <text class="label purple" x="535" y="92" text-anchor="middle">STAGE 2: FUSION</text>
+  <text class="meta" x="535" y="110" text-anchor="middle">Feature Concatenation</text>
+  <text class="meta" x="535" y="124" text-anchor="middle">Stress Classifier</text>
+
+  <line class="flow" x1="618" y1="100" x2="656" y2="100" />
+
+  <rect class="box" x="656" y="64" width="140" height="72" rx="8" />
+  <text class="label green" x="726" y="92" text-anchor="middle">ASSESSMENT</text>
+  <text class="meta" x="726" y="110" text-anchor="middle">Outperforms Baselines</text>
+  <text class="meta" x="726" y="124" text-anchor="middle">Cross-User Reliability</text>
+
+  <rect class="box" x="24" y="160" width="772" height="32" rx="6" />
+  <text class="sub" x="40" y="180">
+    DOI: <tspan class="blue">10.1007/978-3-032-16632-6_33</tspan>   ·   22nd Int. Conf. on Distributed Computing &amp; Intelligent Technology (Jan 2026)
+  </text>
+</svg>
