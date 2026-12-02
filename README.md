@@ -65,6 +65,22 @@ Full-stack Progressive Web App unifying customer/vehicle records, bay scheduling
 `React 18` `Node.js` `Express` `PostgreSQL` `Tailwind CSS` `JWT / RBAC` `PWA`
 
 ---
+#### 👁️ [Household Vision — Multimodal Activity Recognition & Video Annotation Pipeline](https://github.com/Techno-ProCoder/household-vision-pipeline)
+Modular 11-package Python 3.12 computer vision pipeline for egocentric household video understanding, hand-object interaction (HOI) fusion, and automated temporal activity segmentation.
+
+<p align="center">
+  <a href="https://github.com/Techno-ProCoder/household-vision-pipeline">
+    <img src="./assets/household-vision.gif" alt="Household Vision Multimodal CV Pipeline" width="100%"/>
+  </a>
+</p>
+
+- **Vision & HOI Fusion:** Integrates MediaPipe Hands (21 landmarks), Ultralytics YOLOv8, an HSV yellow-cloth candidate heuristic, IoU tracking, EMA wrist-velocity smoothing, and support-surface exclusions (`0` false person/table hits).
+- **Engineering & Validation:** Enforces a mandatory `--redacted` privacy gate, fixes Windows 11 MediaPipe/PyArrow native DLL load order, and exports schema-validated JSON, CSV, Apache Parquet, and annotated MP4s (`121` frames in **33.0s** CPU, `7/7` Pytest tests passing).
+- **Resources:** [Repository](https://github.com/Techno-ProCoder/household-vision-pipeline) · [Demo Video](https://github.com/Techno-ProCoder/household-vision-pipeline/blob/main/demo/Demo%20Implementation.mp4) · [Project Report (PDF)](https://github.com/Techno-ProCoder/household-vision-pipeline/blob/main/docs/Project%20Report.pdf)
+
+`Python 3.12` `YOLOv8` `MediaPipe` `OpenCV` `PyTorch` `Apache Parquet` `SQLite` `Pytest`
+
+---
 
 #### 🗄️ RoomEase DBMS & Real-Time Banking Transaction Engine
 Normalized relational database systems built in PostgreSQL and SQL to enforce strict ACID consistency for room allocations, financial transfers, and audit trails.
