@@ -129,3 +129,4 @@ Normalized relational database systems built in PostgreSQL and SQL to enforce st
 <div align="center">
   <sub>Explore my interactive portfolio at <a href="https://aarpit-portfolio.aarpitroul.workers.dev/"><b>aarpit-portfolio.aarpitroul.workers.dev</b></a></sub>
 </div>
+<!-- profile-v1 -->
