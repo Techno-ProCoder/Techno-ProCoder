@@ -1,5 +1,5 @@
 <div align="center">
-
+  
 <!-- Live Animated Typing Banner -->
 <a href="https://aarpit-portfolio.aarpitroul.workers.dev/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=55&lines=Full-Stack+Systems+%26+Data+Engineering;Published+AI+Researcher+(Springer+LNCS);1%2C800%2B+Problems+Solved+%C2%B7+CodeChef+Diamond;Building+Multi-Tenant+APIs+%26+ML+Pipelines" alt="Typing SVG" />
